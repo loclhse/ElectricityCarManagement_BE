@@ -1,3 +1,4 @@
+# ElectricityCarManagement
 # Electric Car Management System
 
 Hệ thống quản lý xe điện được xây dựng theo kiến trúc **Clean Architecture** với .NET 8.
