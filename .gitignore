@@ -1,0 +1,15 @@
+# Ignore Visual Studio cache and temporary files
+.vs/
+bin/
+obj/
+*.user
+*.suo
+*.log
+*.vsidx
+*.db
+*.exe
+*.pdb
+*.cache
+*.tmp
+*.dll
+*.local
